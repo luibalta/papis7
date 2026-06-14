@@ -1,0 +1,126 @@
+#EXTM3U 
+#EXTINF:-1, FIFA+
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1, SKY LA LIGA
+http://177.10.184.60:8002/play/a01d/index.m3u8
+#EXTINF:-1, SKY LA LIGA OP2
+http://190.61.101.11:7050/play/a04g
+#EXTINF:-1, SKY LA LIGA OP3
+http://201.190.41.246:8822/play/a02h
+#EXTINF:-1, FUTV
+http://186.33.25.234:8125/play/a0cn/index.m3u8 
+#EXTINF:-1, TD+
+http://190.105.128.198:5800/play/a02g
+#EXTINF:-1, TD+ 2
+http://190.105.128.198:5800/play/a02h
+
+#EXTINF:-1, BEINSPORT XTRA Ñ
+https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
+#EXTINF:-1, BEINSPORT USA
+http://23.237.104.106:8080/USA_BEIN/index.m3u8
+#EXTINF:-1, BEINSPORT ENG
+https://ir14.livekadeh.com/hls2/bein1.m3u8
+#EXTINF:-1, ESPN ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn.stream/playlist.m3u8
+#EXTINF:-1, ESPN OP2
+http://181.78.21.174:8015/play/a00l/index.m3u8
+#EXTINF:-1, ESPN 2 
+http://181.224.255.210:8001/play/a0oj/index.m3u8
+#EXTINF:-1, ESPN 2 ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn2.stream/playlist.m3u8
+#EXTINF:-1, ESPN 3
+http://179.1.87.75:8098/play/a0hn/index.m3u8
+#EXTINF:-1, ESPN 3 ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn3.stream/playlist.m3u8
+#EXTINF:-1, ESPN 4
+http://179.1.87.75:8098/play/a0fu/index.m3u8
+#EXTINF:-1, ESPN 5
+http://181.224.255.210:8001/play/a0pr/index.m3u8
+#EXTINF:-1, ESPN 6
+http://179.1.87.75:8098/play/a0up/index.m3u8
+#EXTINF:-1, ESPN 7
+http://181.224.255.210:8001/play/a0m5/index.m3u8
+#EXTINF:-1, FOX SPORT MX 
+http://186.33.25.234:8125/play/a0e5/index.m3u8
+#EXTINF:-1, FOX SPORT 2 
+http://179.1.87.75:8098/play/a0fg/index.m3u8
+#EXTINF:-1, FOX SPORT 3 
+http://179.1.87.75:8098/play/a0fh/index.m3u8
+#EXTINF:-1, LIGA MAX
+http://179.1.87.75:8098/play/a0t4/index.m3u8
+#EXTINF:-1, TUDN MX
+http://24.152.53.3:8090/play/a012/index.m3u8 
+#EXTINF:-1, TUDN USA
+http://177.10.184.60:8002/play/a00e/index.m3u8
+#EXTINF:-1, DAZN 2
+http://23.237.104.106:8080/DAZN_2/index.m3u8
+#EXTINF:-1, DAZN 3
+http://23.237.104.106:8080/DAZN_3/index.m3u8
+#EXTINF:-1, DAZN 4
+http://23.237.104.106:8080/DAZN_4/index.m3u8
+#EXTINF:-1, CLARO SPORT 
+http://186.33.25.234:8125/play/a0d3
+#EXTINF:-1, CLARO SPORT 2
+http://186.33.25.234:8125/play/a07c
+#EXTINF:-1, CLARO SPORT MX
+http://201.77.60.62:8002/play/a0cm/index.m3u8
+#EXTINF:-1, FOXONE
+http://190.105.128.198:5800/play/a05p
+#EXTINF:-1, DIRECTV SPORT 
+http://181.224.255.210:8001/play/a0s8/index.m3u8 
+#EXTINF:-1, TNT SPORTS
+http://179.1.87.75:8098/play/a0u6/index.m3u8
+#EXTINF:-1, TNT SPORTS OP2
+http://38.44.109.41:8003/play/a0g4/index.m3u8
+#EXTINF:-1, EVENTO
+http://38.188.186.47:4000/play/a03r/index.m3u8 
+#EXTINF:-1, WIN SPORT 
+http://179.1.87.75:8098/play/a0he/index.m3u8
+#EXTINF:-1, UNIVERSO
+http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
+#EXTINF:-1, TELEMUNDO 
+http://190.11.225.124:5000/live/telemundo_hd/playlist.m3u8
+#EXTINF:-1, FOX DEPORTES 
+http://186.33.25.234:8125/play/a04p
+#EXTINF:-1, T Y C SPORT 
+http://playcom.trapemn.tv:1935/transcoderip/tycsports.stream/playlist.m3u8
+#EXTINF:-1, REPRETEL 6
+http://186.33.25.234:8125/play/a09g
+#EXTINF:-1, CANAL 3 GUATE
+http://186.33.25.234:8125/play/a0bg
+#EXTINF:-1, CANAL 4 ES
+http://186.33.25.234:8125/play/a03w
+#EXTINF:-1, AZTECA 7
+http://190.61.101.11:7050/play/a09b/index.m3u8
+#EXTINF:-1, AZTECA DEPORTES 
+http://181.78.21.46:8009/play/a02y
+#EXTINF:-1, CHILEVISION
+http://179.1.87.75:8098/play/a0tw/index.m3u8
+#EXTINF:-1, TV PUBLICA
+http://playcom.trapemn.tv:1935/transcoderip/tvpublica.stream/playlist.m3u8
+#EXTINF:-1, CBS SPORT 
+http://stream.cammonitorplus.net/1751/index.m3u8
+#EXTINF:-1, NBC
+http://stream.cammonitorplus.net/1749/index.m3u8
+#EXTINF:-1, FOX USA
+http://stream.cammonitorplus.net/1748/index.m3u8
+#EXTINF:-1, CTV CANADÁ 
+http://stream.cammonitorplus.net/1712/index.m3u8
+#EXTINF:-1, SPACE 
+http://190.11.225.124:5000/live/space_hd/playlist.m3u8
+#EXTINF:-1, DIRECTV 
+https://streamvidex.qzz.io/videx/dsportsar/index.m3u8
+#EXTINF:-1, DIRECTV 2
+https://streamvidex.qzz.io/videx/dsports2ar/index.m3u8
+#EXTINF:-1, ESPN 2
+https://streamvidex.qzz.io/videx/espn2/index.m3u8
+#EXTINF:-1, ESPN 
+https://streamvidex.qzz.io/videx/espn/index.m3u8
+#EXTINF:-1, DIRECTV SS
+https://streamvidex.qzz.io/videx/dsportsar/sub/https%3A%2F%2Fpt779.streamingtv687.com%3A443%2Fglobal%2Fdsportsar%2Ftracks-v1a1%2Fmono.m3u8%3Fip%3D198.91.81.11%26token%3Deb9168a3aaed612eda48310f8a01baed155389c2-8e-1781508288-1781454288
+#EXTINF:-1, DIRECTV 2 SS
+https://streamvidex.qzz.io/videx/dsportsar/sub/https%3A%2F%2Fpt779.streamingtv687.com%3A443%2Fglobal%2Fdsports2ar%2Ftracks-v1a1%2Fmono.m3u8%3Fip%3D198.91.81.11%26token%3Deb9168a3aaed612eda48310f8a01baed155389c2-8e-1781508288-1781454288
+#EXTINF:-1, TEST
+https://streamvidex.qzz.io/videx/dsportsar/sub/tracks-v1a1-2/mono.m3u8 
+
+
